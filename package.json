@@ -34,5 +34,8 @@
     "@types/topojson-specification": "^1.0.5",
     "tailwindcss": "^4.3.3",
     "typescript": "^5.9.3"
+  },
+  "overrides": {
+    "uuid": "^11.1.1"
   }
 }
