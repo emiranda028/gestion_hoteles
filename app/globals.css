@@ -29,7 +29,14 @@ input[type="number"] {
 /* los montos no se cortan en dos líneas */
 td.text-right, th.text-right { white-space: nowrap; }
 
+@page { size: A4; margin: 12mm; }
 @media print {
+  /* informe de gestión: cada sección en su hoja, con los colores tal cual */
+  .informe { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .informe .hoja { break-before: page; }
+  .informe .hoja:first-of-type, .informe form + .hoja { break-before: auto; }
+  .informe .portada-informe { min-height: 270mm; }
+  .informe table tr { break-inside: avoid; }
   .no-imprimir { display: none !important; }
   body { background: white; }
   .tarjeta { box-shadow: none !important; border-color: #d4d4d4 !important; break-inside: avoid; }

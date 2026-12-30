@@ -11,6 +11,7 @@ export const SECCIONES = [
   { href: '/tablero', texto: 'Tablero' },
   { href: '/proyecciones', texto: 'Proyecciones' },
   { href: '/corporativas', texto: 'Cuentas corporativas' },
+  { href: '/informe', texto: 'Informe de gestión' },
   { href: '/simulador', texto: 'Simulador' },
   { href: '/forecast', texto: 'Forecast y Budget' },
   { href: '/cobranzas', texto: 'Cobranzas' },

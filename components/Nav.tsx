@@ -23,6 +23,7 @@ const ANALISIS: Enlace[] = [
   { href: '/tablero', texto: 'Tablero' },
   { href: '/proyecciones', texto: 'Proyecciones' },
   { href: '/corporativas', texto: 'Cuentas corporativas' },
+  { href: '/informe', texto: 'Informe de gestión' },
   { href: '/simulador', texto: 'Simulador' },
 ]
 // Herramientas de trabajo del hotel: se cargan y editan desde la plataforma
